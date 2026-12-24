@@ -44,8 +44,8 @@ import pandas as pd
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
-from hawformer.data.build import build_adjacency                  # noqa: E402
-from hawformer.utils import get_logger                            # noqa: E402
+from hamformer.data.build import build_adjacency                  # noqa: E402
+from hamformer.utils import get_logger                            # noqa: E402
 
 LOG = get_logger()
 

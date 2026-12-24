@@ -15,9 +15,9 @@ import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
-from hawformer.data.build import build_dataset          # noqa: E402
-from hawformer.data.micro import build_micro_graph      # noqa: E402
-from hawformer.utils import get_logger, load_config     # noqa: E402
+from hamformer.data.build import build_dataset          # noqa: E402
+from hamformer.data.micro import build_micro_graph      # noqa: E402
+from hamformer.utils import get_logger, load_config     # noqa: E402
 
 LOG = get_logger()
 
@@ -60,7 +60,7 @@ def main() -> None:
             # No spatial mapping is needed or wanted.
             cells = node_ids
         else:
-            from hawformer.data.geohash import encode
+            from hamformer.data.geohash import encode
             latlon = z["node_latlon"]
             if not np.isfinite(latlon).all():
                 LOG.error("node coordinates missing: cannot map sensors to grid "

@@ -19,13 +19,13 @@ import torch
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
-from hawformer.data.dataset import load_bundle, make_loaders, WindowDataset  # noqa: E402
-from hawformer.evaluate import format_report, full_report                    # noqa: E402
-from hawformer.models.hawformer import HAWFormer, ModelConfig                # noqa: E402
-from hawformer.models.hierarchy import (build_hierarchy, semantic_descriptor,  # noqa: E402
+from hamformer.data.dataset import load_bundle, make_loaders, WindowDataset  # noqa: E402
+from hamformer.evaluate import format_report, full_report                    # noqa: E402
+from hamformer.models.hawformer import HAWFormer, ModelConfig                # noqa: E402
+from hamformer.models.hierarchy import (build_hierarchy, semantic_descriptor,  # noqa: E402
                                         suggest_P)
-from hawformer.train import TrainConfig, evaluate, train                     # noqa: E402
-from hawformer.utils import (configure_backends, count_parameters,          # noqa: E402
+from hamformer.train import TrainConfig, evaluate, train                     # noqa: E402
+from hamformer.utils import (configure_backends, count_parameters,          # noqa: E402
                              get_logger, load_config, pick_device, save_json,
                              set_seed)
 

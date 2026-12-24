@@ -23,8 +23,8 @@ import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
-from hawformer.data.dataset import load_bundle                          # noqa: E402
-from hawformer.utils import get_logger, load_config                     # noqa: E402
+from hamformer.data.dataset import load_bundle                          # noqa: E402
+from hamformer.utils import get_logger, load_config                     # noqa: E402
 
 LOG = get_logger()
 warnings.filterwarnings("ignore")

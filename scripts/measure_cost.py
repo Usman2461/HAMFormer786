@@ -44,15 +44,15 @@ import torch
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
-from hawformer.data.dataset import load_bundle, make_loaders            # noqa: E402
-from hawformer.models.hawformer import huber_loss                       # noqa: E402
-from hawformer.utils import get_logger, load_config, save_json          # noqa: E402
+from hamformer.data.dataset import load_bundle, make_loaders            # noqa: E402
+from hamformer.models.hawformer import huber_loss                       # noqa: E402
+from hamformer.utils import get_logger, load_config, save_json          # noqa: E402
 
 # The model is built by train.py's own builder rather than a copy of it: a
 # second construction path would be free to drift, and then the cost table
 # would describe a model that was never trained.
 from train import build_model                                           # noqa: E402
-from hawformer.train import _predictor_params                           # noqa: E402
+from hamformer.train import _predictor_params                           # noqa: E402
 
 LOG = get_logger()
 
@@ -92,7 +92,7 @@ def _node_cells(cfg: dict, bundle):
     latlon = bundle.node_latlon
     if latlon is None or not np.isfinite(latlon).all():
         return [str(n) for n in bundle.node_ids]
-    from hawformer.data.geohash import encode
+    from hamformer.data.geohash import encode
     p = int(cfg["raw"].get("geohash_precision", 7))
     return [encode(float(la), float(lo), p) for la, lo in latlon]
 
@@ -228,7 +228,7 @@ def measure(cfg_path: str, runs_dir: str, processed: str,
     out["micro_build_s"] = float("nan")
     if not skip_micro and corpus.exists():
         try:
-            from hawformer.data.micro import build_micro_graph
+            from hamformer.data.micro import build_micro_graph
             mc = cfg.get("micro", {})
             cells = _node_cells(cfg, bundle)
             t0 = time.perf_counter()

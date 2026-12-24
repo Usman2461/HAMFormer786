@@ -32,7 +32,7 @@ different balance guarantees, so install it if you want the multilevel scheme.
 Neither dataset is redistributed here.
 
 **Qingdao** — node-level passage counts plus taxi trajectories, 1–19 August
-2019, 06:00–18:00 daily. 134 nodes, 2736 five-minute steps.
+2019, 07:00–19:00 daily. 134 nodes, 2736 five-minute steps.
 
 ```bash
 python3 scripts/prepare_qdb.py --raw /path/to/qingdao

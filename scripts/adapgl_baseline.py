@@ -28,9 +28,9 @@ import torch.nn as nn
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 
-from hawformer.data.dataset import load_bundle, make_loaders                 # noqa: E402
-from hawformer.metrics import adapstwt_metrics                               # noqa: E402
-from hawformer.utils import get_logger, load_config                          # noqa: E402
+from hamformer.data.dataset import load_bundle, make_loaders                 # noqa: E402
+from hamformer.metrics import adapstwt_metrics                               # noqa: E402
+from hamformer.utils import get_logger, load_config                          # noqa: E402
 
 LOG = get_logger()
 
@@ -43,9 +43,9 @@ def main() -> None:
     ap.add_argument("--tag", default=None)
     ap.add_argument("--runs", default="runs")
     ap.add_argument("--processed", default="processed")
-    ap.add_argument("--rounds", type=int, default=12)
+    ap.add_argument("--rounds", type=int, default=50)
     ap.add_argument("--pred-epochs", type=int, default=5)
-    ap.add_argument("--patience", type=int, default=4)
+    ap.add_argument("--patience", type=int, default=6)
     ap.add_argument("--lr", type=float, default=1e-3)
     ap.add_argument("--graph-lr", type=float, default=1e-3)
     ap.add_argument("--feature-num", type=int, default=32)

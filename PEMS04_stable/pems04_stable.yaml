@@ -1,0 +1,13 @@
+# Same settings as the original PEMS04 runs. The only model change is qk_norm.
+inherit: code/configs/qdb19.yaml
+name: pems04
+device: cuda
+smooth: false
+micro:
+  enabled: false
+model:
+  use_micro: false
+  relap_on_freeze: false
+  qk_norm: true          # the fix: bounded (scaled cosine) attention scores
+  sparse_geo: true       # speed only, same function as the dense mask
+  grad_checkpoint: true  # speed/memory only, run.py may switch it off

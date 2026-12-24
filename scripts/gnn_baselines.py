@@ -27,9 +27,9 @@ import torch.nn as nn
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from hawformer.data.dataset import load_bundle, make_loaders                 # noqa: E402
-from hawformer.metrics import adapstwt_metrics                               # noqa: E402
-from hawformer.utils import configure_backends, get_logger, load_config      # noqa: E402
+from hamformer.data.dataset import load_bundle, make_loaders                 # noqa: E402
+from hamformer.metrics import adapstwt_metrics                               # noqa: E402
+from hamformer.utils import configure_backends, get_logger, load_config      # noqa: E402
 from gnn_models import (STGCN, DCRNN, ASTGCN, GraphWaveNet,                   # noqa: E402
                         cheb_supports, transition_supports)
 
@@ -79,8 +79,8 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--runs", default="runs")
     ap.add_argument("--processed", default="processed")
-    ap.add_argument("--epochs", type=int, default=80)
-    ap.add_argument("--patience", type=int, default=15)
+    ap.add_argument("--epochs", type=int, default=250)
+    ap.add_argument("--patience", type=int, default=30)
     ap.add_argument("--lr", type=float, default=1e-3)
     ap.add_argument("--weight-decay", type=float, default=1e-4)
     a = ap.parse_args()
