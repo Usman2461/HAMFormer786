@@ -23,7 +23,7 @@ pip install -r requirements.txt
 Python 3.10+. Training used a single NVIDIA RTX 4060 Laptop GPU; the code runs
 on CPU but the 250-epoch schedule is impractical there.
 
-`pymetis` is optional. Without it, `hawformer/models/hierarchy.py` falls back to
+`pymetis` is optional. Without it, `hamformer/models/hierarchy.py` falls back to
 a spectral partitioner with greedy rebalancing — a different algorithm with
 different balance guarantees, so install it if you want the multilevel scheme.
 
@@ -99,7 +99,7 @@ across the hierarchy from the approximation outward.
 ## Layout
 
 ```
-hawformer/
+hamformer/
   data/      dataset assembly, GeoHash tokenization, Kalman smoothing,
              microscopic (Word2Vec) graph construction
   models/    hagl.py, bwst.py, wavelet.py, hierarchy.py, hawformer.py
