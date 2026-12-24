@@ -143,7 +143,7 @@ def selftest():
     """The bounded scores stay bounded; the index form equals the dense form."""
     connect()
     import torch
-    from hawformer.models.bwst import MultiScaleAttention as M
+    from hamformer.models.bwst import MultiScaleAttention as M
     torch.manual_seed(0)
     N, k = 40, 6
     mask = torch.rand(N, N).topk(k, dim=1).indices

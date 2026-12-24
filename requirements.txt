@@ -7,4 +7,4 @@ PyYAML>=6.0
 gensim>=4.3        # skip-gram for the microscopic branch
 # optional: pymetis  -- used for balanced partitioning when present.
 # Without it the code falls back to a spectral + balanced-KMeans partitioner
-# implemented in hawformer/models/hierarchy.py, so nothing breaks.
+# implemented in hamformer/models/hierarchy.py, so nothing breaks.

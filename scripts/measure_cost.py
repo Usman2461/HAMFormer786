@@ -45,7 +45,7 @@ import torch
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
 from hamformer.data.dataset import load_bundle, make_loaders            # noqa: E402
-from hamformer.models.hawformer import huber_loss                       # noqa: E402
+from hamformer.models.hamformer import huber_loss                       # noqa: E402
 from hamformer.utils import get_logger, load_config, save_json          # noqa: E402
 
 # The model is built by train.py's own builder rather than a copy of it: a
@@ -287,8 +287,8 @@ def emit_table(rows: List[Dict], out: Path) -> None:
     L.append(line("Micro branch", "s, one-off", "micro_build_s", 1.0, 1))
     L.append(line("BWST predictor", "s / epoch", "predictor_epoch", 1.0, 1))
     L.append("\\midrule")
-    L.append(line("HAWFormer, training", "s / epoch", "train_s_per_epoch", 1.0, 1))
-    L.append(line("HAWFormer, inference", "ms / batch", "infer_s_per_batch",
+    L.append(line("HAMFormer, training", "s / epoch", "train_s_per_epoch", 1.0, 1))
+    L.append(line("HAMFormer, inference", "ms / batch", "infer_s_per_batch",
                   1000.0, 1))
     L.append(line("Parameters", "thousand", "params_total", 1e-3, 1))
     L += ["\\bottomrule", "\\end{tabular}"]

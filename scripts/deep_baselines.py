@@ -5,7 +5,7 @@
     python3 scripts/deep_baselines.py --config configs/qdb19.yaml --model arima
 
 Both consume exactly the windows, splits, normalisation statistics and metrics
-that a HAWFormer run consumes, and both write runs/<name>/<tag>_seed<k>/
+that a HAMFormer run consumes, and both write runs/<name>/<tag>_seed<k>/
 predictions.npz in the same layout, so the table generator cannot tell them
 apart from a trained run and no separate evaluation path can drift.
 

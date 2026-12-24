@@ -1,4 +1,4 @@
-"""Publication figures for the HAWFormer paper.
+"""Publication figures for the HAMFormer paper.
 
 Every figure is written as vector PDF (for LaTeX) and PNG (for previewing) at
 IEEE column widths, so `\\includegraphics` needs no scaling.
@@ -306,7 +306,7 @@ def fig_ablation(out_dir: Path, rows: List[Tuple[str, str, Dict[str, Tuple[float
                  metrics=("MAE", "RMSE", "WAPE")) -> Path:
     """Fig. 7 -- ablation grid: change from the full model, with seed spread.
 
-    Plotted as *difference from HAWFormer* rather than absolute error, because
+    Plotted as *difference from HAMFormer* rather than absolute error, because
     the question each variant answers is "how much worse without this?" -- and
     a bar chart of near-identical absolute values hides exactly that.
     """
@@ -476,7 +476,7 @@ def fig_predictions(out_dir: Path, y_true: np.ndarray, y_pred: np.ndarray,
     fig, ax = plt.subplots(figsize=(COL2 * 0.72, 1.7))
     ax.plot(t, y_true[:n, step, node], color=INK, lw=1.2, label="ground truth")
     ax.plot(t, y_pred[:n, step, node], color=CAT[0], lw=1.2, ls="--",
-            label="HAWFormer")
+            label="HAMFormer")
     _finish(ax, "hour of test period", "flow (veh / 5 min)",
             f"node {node_name or node}, {(step+1)*5}-minute horizon", legend=True)
     return save(fig, out_dir, "fig12_predictions")

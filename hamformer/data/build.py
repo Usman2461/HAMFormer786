@@ -571,7 +571,7 @@ def build_dataset(cfg: Dict, out_dir: str) -> str:
                      max_gap_minutes=float(raw.get("corpus_max_gap_minutes", 30)))
     else:
         LOG.warning("no trajectories supplied; the microscopic branch will be "
-                    "disabled and the model runs as HAWFormer-minus")
+                    "disabled and the model runs as HAMFormer-minus")
         open(corpus_path, "w").close()
 
     steps_per_day = int(pd.Timedelta("1D") / pd.Timedelta(freq))

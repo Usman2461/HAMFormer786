@@ -102,7 +102,7 @@ across the hierarchy from the approximation outward.
 hamformer/
   data/      dataset assembly, GeoHash tokenization, Kalman smoothing,
              microscopic (Word2Vec) graph construction
-  models/    hagl.py, bwst.py, wavelet.py, hierarchy.py, hawformer.py
+  models/    hagl.py, bwst.py, wavelet.py, hierarchy.py, hamformer.py
   train.py   alternating loop, graph bank, hierarchy refresh
   metrics.py single scoring implementation used for every model
 scripts/     training, data preparation, baselines, ablations, tables, figures

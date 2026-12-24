@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Train and evaluate HAWFormer.
+"""Train and evaluate HAMFormer.
 
     python scripts/train.py --config configs/chengdu.yaml
     python scripts/train.py --config configs/qingdao.yaml --seed 1 --tag run1
@@ -19,13 +19,13 @@ import torch
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
-from hawformer.data.dataset import load_bundle, make_loaders, WindowDataset  # noqa: E402
-from hawformer.evaluate import format_report, full_report                    # noqa: E402
-from hawformer.models.hawformer import HAWFormer, ModelConfig                # noqa: E402
-from hawformer.models.hierarchy import (build_hierarchy, semantic_descriptor,  # noqa: E402
+from hamformer.data.dataset import load_bundle, make_loaders, WindowDataset  # noqa: E402
+from hamformer.evaluate import format_report, full_report                    # noqa: E402
+from hamformer.models.hamformer import HAMFormer, ModelConfig                # noqa: E402
+from hamformer.models.hierarchy import (build_hierarchy, semantic_descriptor,  # noqa: E402
                                         suggest_P)
-from hawformer.train import TrainConfig, evaluate, train                     # noqa: E402
-from hawformer.utils import (configure_backends, count_parameters,          # noqa: E402
+from hamformer.train import TrainConfig, evaluate, train                     # noqa: E402
+from hamformer.utils import (configure_backends, count_parameters,          # noqa: E402
                              get_logger, load_config, pick_device, save_json,
                              set_seed)
 
@@ -48,7 +48,7 @@ def apply_sets(cfg: dict, sets: list) -> dict:
     return cfg
 
 
-def build_model(cfg: dict, bundle, npz_dir: Path, device) -> HAWFormer:
+def build_model(cfg: dict, bundle, npz_dir: Path, device) -> HAMFormer:
     mc = cfg["model"]
     dc = cfg["data"]
 
@@ -87,7 +87,7 @@ def build_model(cfg: dict, bundle, npz_dir: Path, device) -> HAWFormer:
         qk_norm=bool(mc.get("qk_norm", False)),
         sparse_geo=bool(mc.get("sparse_geo", False)),
     )
-    model = HAWFormer(model_cfg).to(device)
+    model = HAMFormer(model_cfg).to(device)
 
     A_mi = None
     mp = npz_dir / "micro.npy"
@@ -98,7 +98,7 @@ def build_model(cfg: dict, bundle, npz_dir: Path, device) -> HAWFormer:
             A_mi = None
     if A_mi is None and model_cfg.use_micro:
         LOG.warning("no microscopic graph available -> forcing use_micro=false "
-                    "(this is the HAWFormer-minus configuration)")
+                    "(this is the HAMFormer-minus configuration)")
         model.cfg.use_micro = False
         model.hagl.use_micro = False
 

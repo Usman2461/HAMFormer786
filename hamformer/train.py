@@ -32,7 +32,7 @@ import torch.nn as nn
 
 from .data.dataset import Bundle
 from .metrics import all_metrics
-from .models.hawformer import HAWFormer, huber_loss
+from .models.hamformer import HAMFormer, huber_loss
 from .models.hierarchy import build_hierarchy
 from .utils import get_logger, save_json
 
@@ -109,7 +109,7 @@ def _to_device(batch, device):
 
 @torch.no_grad()
 def evaluate(
-    model: HAWFormer,
+    model: HAMFormer,
     loader,
     bundle: Bundle,
     device,
@@ -158,13 +158,13 @@ def _loss(pred_norm, pred_orig, y, m, bundle, tcfg):
     return huber_loss(pred_orig, y, m, tcfg.huber_delta)
 
 
-def _predictor_params(model: HAWFormer):
+def _predictor_params(model: HAMFormer):
     hagl_ids = {id(p) for p in model.hagl.parameters()}
     return [p for p in model.parameters() if id(p) not in hagl_ids]
 
 
 def train(
-    model: HAWFormer,
+    model: HAMFormer,
     loaders: Dict[str, torch.utils.data.DataLoader],
     bundle: Bundle,
     tcfg: TrainConfig,

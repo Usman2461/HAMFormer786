@@ -1,1 +1,1 @@
-from .hawformer import HAWFormer  # noqa: F401
+from .hamformer import HAMFormer  # noqa: F401

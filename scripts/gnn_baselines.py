@@ -5,7 +5,7 @@
     python3 scripts/gnn_baselines.py --config configs/qdb19.yaml --model stgcn --micro
 
 They see exactly the windows, splits, normalisation statistics and metrics that
-HAWFormer and Adap-STWT see, and write runs/<name>/<tag>_seed<k>/predictions.npz
+HAMFormer and Adap-STWT see, and write runs/<name>/<tag>_seed<k>/predictions.npz
 in the same layout, so one table generator reads all of them and no separate
 evaluation path can drift.
 
@@ -58,7 +58,7 @@ def topk_rows(a: np.ndarray, k: int) -> np.ndarray:
 
     The trajectory graph is an all-pairs similarity, so fusing it raw makes the
     adjacency 100% dense -- every baseline then does full N^2 propagation and
-    Table V would be comparing density, not trajectory evidence.  HAWFormer
+    Table V would be comparing density, not trajectory evidence.  HAMFormer
     sparsifies this graph before using it, so the baselines get the same budget.
     """
     a = np.asarray(a, dtype=np.float64).copy()

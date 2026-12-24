@@ -27,7 +27,7 @@ def main() -> None:
     ap.add_argument("--config", required=True)
     ap.add_argument("--out", default=None, help="output dir (default processed/<name>)")
     ap.add_argument("--skip-micro", action="store_true",
-                    help="skip skip-gram training; runs as HAWFormer-minus")
+                    help="skip skip-gram training; runs as HAMFormer-minus")
     ap.add_argument("--corpus-limit", type=int, default=None,
                     help="cap corpus sequences for a fast first pass")
     a = ap.parse_args()
@@ -47,7 +47,7 @@ def main() -> None:
     if a.skip_micro or not mc.get("enabled", True) or not corpus.exists() \
             or corpus.stat().st_size == 0:
         LOG.warning("microscopic graph skipped -> zeros; the model will run "
-                    "as HAWFormer-minus unless you set model.use_micro: false")
+                    "as HAMFormer-minus unless you set model.use_micro: false")
         np.save(micro_path, np.zeros((N, N), dtype=np.float32))
     else:
         # In grid mode node ids ARE geohash cells, so they index the corpus

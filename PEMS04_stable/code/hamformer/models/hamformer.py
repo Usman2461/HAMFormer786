@@ -1,4 +1,4 @@
-"""HAWFormer: full model assembly."""
+"""HAMFormer: full model assembly."""
 from __future__ import annotations
 
 import math
@@ -131,7 +131,7 @@ class DataEmbedding(nn.Module):
         return self.drop(h), te
 
 
-class HAWFormer(nn.Module):
+class HAMFormer(nn.Module):
     def __init__(self, cfg: ModelConfig):
         super().__init__()
         self.cfg = cfg

@@ -13,7 +13,7 @@ import numpy as np
 import torch
 import yaml
 
-LOGGER_NAME = "hawformer"
+LOGGER_NAME = "hamformer"
 
 
 def get_logger(name: str = LOGGER_NAME, logfile: Optional[str] = None) -> logging.Logger:
