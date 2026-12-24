@@ -1,7 +1,7 @@
 inherit: default.yaml
 name: qdb19
 
-# Qingdao, 1-19 August 2019, 06:00-18:00 daily: 134 nodes over 2736 five-minute
+# Qingdao, 1-19 August 2019, 07:00-19:00 daily: 134 nodes over 2736 five-minute
 # steps.  Node-level passage counts plus taxi trajectories on an instrumented
 # road network.  scripts/prepare_qdb.py builds the tensors.
 #
