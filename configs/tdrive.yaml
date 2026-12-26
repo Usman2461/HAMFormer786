@@ -33,7 +33,14 @@ raw:
     lat_column: lat
     lon_column: lon
 
-  corpus_file: data/tdrive/corpus.txt.gz
+  # Movement corpus, built from the raw T-Drive files (one per taxi) so that it
+  # can be cut at the end of the training split.  A prepared token file can be
+  # given as `corpus_file:` instead, but it has no timestamps: it must contain
+  # training-period trips only (before 2008-02-06 20:50 for the 7:1:2 split).
+  geohash_precision: 6
+  trajectory:
+    format: tdrive_dir
+    path: data/tdrive/taxi_log_2008_by_id
 
   # Gaussian-kernel adjacency on great-circle distance between cell centers.
   # sigma is pinned to roughly one cell width rather than left to the spread of
