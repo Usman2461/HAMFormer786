@@ -1,17 +1,45 @@
-MIT License
-
+Professional Use, No-AI License
+(Modified from the MIT License. This is not the MIT License.)
+ 
 Copyright (c) 2026 Muhammad Usman Arshad, Kuanjiu Zhou, and Yicong Li
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
+ 
+Permission is hereby granted, free of charge, to any qualified professional
+obtaining a copy of this software and associated documentation files (the
+"Software"), to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit other qualified professionals
+to whom the Software is furnished to do so, subject to the following conditions:
+ 
+1. Notice. The above copyright notice and this permission notice, including all
+   of these conditions, shall be included in all copies or substantial portions
+   of the Software, and shall apply to modified versions of it.
+ 
+2. Professional use only. The Software may be used only by qualified
+   professionals. A "qualified professional" is a person who has the training,
+   certification or work experience normally required in the field in which they
+   use the Software. Anyone else needs prior written permission from the
+   copyright holders.
+ 
+3. Ethical use. The Software shall be used in line with the law and with the
+   ethical standards of the user's profession. Any unethical, harmful or
+   unlawful use is prohibited.
+ 
+4. No AI use. The source code and documentation of the Software shall not be:
+ 
+   a. read, reviewed, analyzed or summarized by any artificial intelligence
+      tool, agent, assistant or crawler, whether it acts on its own or at a
+      person's request; or
+ 
+   b. used as training, fine-tuning, testing or evaluation data for any
+      artificial intelligence or machine learning model, or included in any
+      dataset, index or prompt intended for such a model.
+ 
+   This condition does not restrict running the Software for its intended
+   purpose, even if that purpose involves machine learning.
+ 
+5. Termination. This permission ends automatically for anyone who breaks any of
+   these conditions. They shall then stop using the Software and delete all of
+   their copies.
+ 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
@@ -19,3 +47,4 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+ 
