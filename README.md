@@ -125,4 +125,3 @@ under their own terms.
   year    = {2026}
 }
 ```
-> **No AI:** AI tools, agents and crawlers may not read, review, analyze, summarize or train on the code in this repository. Only professionals should use it accordingly to the ethics.
