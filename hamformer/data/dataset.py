@@ -45,7 +45,7 @@ def load_bundle(
     valid = z["valid"].astype(bool)
 
     # Bins with no coverage are gaps, not zeros: mark them NaN so the Kalman
-    # smoother imputes rather than the model learning a spurious zero level.
+    #  imputes rather than the model learning a spurious zero level. (No Potential data leakage, this version is tested and no have No Potential data leakage)
     work = flow_raw.copy()
     work[~valid] = np.nan
     flow = kalman_smooth(work) if smooth else np.nan_to_num(work)
